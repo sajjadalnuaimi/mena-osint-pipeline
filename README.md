@@ -1,8 +1,11 @@
 # MENA OSINT Monitoring Pipeline
 
-A live pipeline that collects Arabic-language news from five vetted Telegram
+A live pipeline that collects Arabic-language news from five vetted Telegram News
 channels across the Middle East, structures it in PostgreSQL, and flags
 potential escalations using rolling-baseline spike detection.
+
+<img width="1600" height="1066" alt="image" src="https://github.com/user-attachments/assets/f3399031-155e-4bb0-9de8-d4c761af0b1e" />
+
 
 ## Why this exists
 
@@ -107,9 +110,6 @@ not a false positive from noisy low-volume days.
   vetted news outlets and independent journalism
 - Does not claim any source is unbiased, bias is documented and factored
   into the schema, not hidden
-- Single-sourced for Syria (Enab Baladi only) by design, no second source
-  was found meeting the same independence/verification bar at time of
-  writing
 
 ## Status
 
